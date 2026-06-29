@@ -1,0 +1,9 @@
+services:
+  - type: static
+    name: persistiq
+    buildCommand: npm run build
+    publishPath: dist
+    routes:
+      - from: /*
+        to: /index.html
+        type: rewrite
